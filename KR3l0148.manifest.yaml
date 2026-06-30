@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR3l0148/v1
+canonical_location: https://kanripo.org/bkk/KR3l0148/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 夏侯鬼語記
+  identifiers:
+    krp: KR3l0148
+  tags:
+    kr-categories: KR3l
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR3l0148.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR3l0148_001.yaml, hash: 'sha256:83d52dd88dd7a64795da3939f9d2b05f2b0ac8b2a91b2c21c191394cc1347eed'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3l0148_001.markers.yaml, hash: 'sha256:271f5aa41baa1c812a95a8eeeb80f1d3f5e4bf13d6d2002eea88be3cadd3df96'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3l0148_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 359
+  label: 夏侯鬼語記
+  type: section
+  level: 1
+hash: sha256:34c97a9e9952ff415347955909f19eb15649f9f021a1749b3942305c2bf24dda
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
